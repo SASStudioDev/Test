@@ -24,3 +24,4 @@ blah2
 fetch test
 pull test
 zxcv
+pull
