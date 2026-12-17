@@ -22,3 +22,4 @@ pull test
 push test
 fetch test
 pull test
+do/od
